@@ -70,8 +70,6 @@ typename boost::math::tools::promote_args<T0__, T2__, T3__>::type
 
 
 
-    // this version of likelihood function does not include observed 0 and 1
-
     // calculate probabilities for observing 0 and 1
     // T0__ prob_tot0 = alpha0 + (beta0 - alpha0) * ftp_cover_priors[0];
     // T0__ prob_tot1 = alpha1 + (beta1 - alpha1) * ftp_cover_priors[0];
